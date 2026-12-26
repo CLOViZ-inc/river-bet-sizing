@@ -1,0 +1,25 @@
+import BetSizing
+#print axioms BetSizing.value_theorem
+#print axioms BetSizing.valueR_theorem
+#print axioms BetSizing.rankingNeeded
+#print axioms BetSizing.borelStrategy
+#print axioms BetSizing.general
+#print axioms BetSizing.independent
+#print axioms BetSizing.equalAngle
+#print axioms BetSizing.equalAngleUnique
+#print axioms BetSizing.ties
+#print axioms BetSizing.gapOnly
+#print axioms BetSizing.geometric
+#print axioms BetSizing.optimalShort
+#print axioms BetSizing.optimalLong
+#print axioms BetSizing.balanced
+#print axioms BetSizing.raise
+#print axioms BetSizing.raiseSharp
+#print axioms BetSizing.smallBets
+#print axioms BetSizing.raiseMenus
+#print axioms BetSizing.fractionsBound
+#print axioms BetSizing.raiserMenu
+#print axioms BetSizing.restore
+#print axioms BetSizing.noCritical
+#print axioms BetSizing.certificate
+#print axioms BetSizing.thirteen
